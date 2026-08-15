@@ -3,7 +3,7 @@
 
   <h1>Papo de Prompt</h1>
 
-  **Sites com personalidade, código bem cuidado e tecnologia que faz sentido.**
+  **Conversas sobre IA, código, negócios e ideias que precisam chegar ao mundo.**
 
   [papodeprompt.com](https://papodeprompt.com) · [GitHub](https://github.com/Cadumendonca) · [Conversar no WhatsApp](https://wa.me/5522999259925?text=Ol%C3%A1%2C%20Carlos!%20Vim%20pelo%20GitHub%20da%20Papo%20de%20Prompt.)
 </div>
@@ -12,11 +12,11 @@
 
 ## Olá, eu sou o Carlos 👋
 
-Tenho 38 anos e gosto de transformar boas ideias em sites claros, bonitos e fáceis de usar.
+Tenho 38 anos e gosto de entender como as coisas funcionam — e depois tentar deixá-las mais simples.
 
 Meu trabalho mistura design, desenvolvimento e inteligência artificial, mas começa sempre do mesmo jeito: com uma boa conversa. Antes de abrir o editor ou escrever código, procuro entender o negócio, as pessoas e o que o projeto realmente precisa resolver.
 
-Este repositório reúne meu portfólio e alguns dos projetos que fizeram parte dessa caminhada.
+Este repositório reúne o site da Papo de Prompt, uma presença editorial pessoal sobre inteligência artificial, código, criatividade e negócios, além de alguns projetos que fizeram parte dessa caminhada.
 
 ## Como eu trabalho
 
