@@ -1,0 +1,64 @@
+{
+  "hosting": {
+    "site": "papodeprompt",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "vilar-senda/**"
+    ],
+    "redirects": [
+      {
+        "source": "/vilar-senda",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/"
+      },
+      {
+        "source": "/vilar-senda/",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/"
+      },
+      {
+        "source": "/vilar-senda/escritorio",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/escritorio/"
+      },
+      {
+        "source": "/vilar-senda/escritorio/",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/escritorio/"
+      },
+      {
+        "source": "/vilar-senda/atuacao",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/atuacao/"
+      },
+      {
+        "source": "/vilar-senda/atuacao/",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/atuacao/"
+      },
+      {
+        "source": "/vilar-senda/caderno",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/caderno/"
+      },
+      {
+        "source": "/vilar-senda/caderno/",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/caderno/"
+      },
+      {
+        "source": "/vilar-senda/contato",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/contato/"
+      },
+      {
+        "source": "/vilar-senda/contato/",
+        "type": 301,
+        "destination": "https://vilar-senda.168.231.91.229.sslip.io/contato/"
+      }
+    ]
+  }
+}
